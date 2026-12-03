@@ -296,6 +296,7 @@
 	"bradykinesia":                     "ti-hand-finger",
 	"body composition":                 "ti-scale",
 	"body size":  			            "ti-ruler-measure",
+	"medical history":  	            "ti-report-medical",
 
 	/* ---- Blood / biological samples ---- */
 	"blood biochemistry":               "ti-test-pipe",
