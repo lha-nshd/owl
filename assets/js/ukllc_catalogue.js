@@ -468,6 +468,24 @@
  }
  }
 
+
+ // Update the basket ticks and "Add all" buttons in place, without rebuilding the
+ // table (a full render() redraws every row, so the lock icons disappear and
+ // reappear). Call refreshBasketCache() first.
+ function syncBasketUI() {
+ document.querySelectorAll(".row-select[data-var-name]").forEach((cb) => {
+ cb.checked = inBasketFast(cb.dataset.varName);
+ });
+ document.querySelectorAll(".variable-panel").forEach((panel) => {
+ const btn = panel.querySelector(".add-all-variables-btn");
+ if (!btn || btn.classList.contains("is-empty")) return;
+ const boxes = Array.from(panel.querySelectorAll(".row-select[data-var-name]"));
+ const all = boxes.length > 0 && boxes.every((b) => inBasketFast(b.dataset.varName));
+ btn.classList.toggle("remove-mode", all);
+ btn.textContent = all ? "Remove all from basket" : "Add all to basket";
+ });
+ }
+
  function render() {
  // Load basket ONCE per render, same as renderTable() in data_dictionary.js
  refreshBasketCache();
@@ -651,15 +669,18 @@
  removeFromBasket(varName);
  }
  refreshBasketCache();
- render();
+ syncBasketUI();
  });
  });
 
  // -- Per-dataset "add all / remove all" ------------------------------
  td.querySelector(".add-all-variables-btn").addEventListener("click", () => {
  if (noResults) return; // nothing to add when the filter matched zero rows
+ refreshBasketCache();
  const varNames = vars.map((v) => v.variable_name).filter(Boolean);
- if (allInBasket) {
+ // Worked out now, not when the panel was drawn, because the table is no longer redrawn on every tick
+ const allNow = varNames.length > 0 && varNames.every((n) => inBasketFast(n));
+ if (allNow) {
  batchRemoveFromBasket(varNames);
  } else {
  const items = vars
@@ -668,7 +689,7 @@
  batchAddToBasket(items);
  }
  refreshBasketCache();
- render();
+ syncBasketUI();
  });
 
  const input = td.querySelector(".variable-search");
@@ -841,6 +862,6 @@
  window.addEventListener("nshd-basket-changed", () => {
  if (!allDatasets.length) return; // catalogue hasn't finished loading yet
  refreshBasketCache();
- render();
+ syncBasketUI();
  });
 })();
