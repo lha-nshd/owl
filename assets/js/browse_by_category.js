@@ -406,12 +406,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // ── Basket (same helpers the category pages use) ──
     let basketSet = new Set();
+    function syncResultTicks() {
+      document.querySelectorAll("#catTbody .add-to-basket").forEach(cb => { cb.checked = basketSet.has(cb.dataset.name); });
+    }
     function refreshBasketSet() {
       basketSet = new Set(typeof loadBasket === "function" ? loadBasket().map(i => i.varName) : []);
     }
     window.addEventListener("nshd-basket-changed", () => {
       refreshBasketSet();
-      if (resultsShown) { renderResults(); }
+      // Update the ticks in place. Re-rendering the table would rebuild every row
+      // and make the lock icons disappear and reappear.
+      if (resultsShown) { syncResultTicks(); updateAddAll(); }
     });
 
     Promise.all([
@@ -637,7 +642,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const vis = pageRows();
         if (vis.every(r => basketSet.has(r.name))) batchRemoveFromBasket(vis.map(r => r.name));
         else batchAddToBasket(vis.map(r => ({ varName: r.name, label: r.label })));
-        refreshBasketSet(); renderResults();
+        refreshBasketSet(); syncResultTicks(); updateAddAll();
         if (typeof updateBasketCountUI === "function") updateBasketCountUI();
       });
       $("catTbody").addEventListener("click", e => {
