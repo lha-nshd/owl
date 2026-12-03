@@ -1,0 +1,390 @@
+{
+  "varname": "nyha_class_myft",
+  "label": "New York Heart Association Functional Class at Enrolment  - Myofit sub-study",
+  "field_id": "70907",
+  "field_id_url": "https://datashare.ndph.ox.ac.uk/nshd46/field.cgi?id=70907",
+  "year": "",
+  "form": "Myofit sub-study",
+  "units": "Not applicable",
+  "derived": "Yes",
+  "sensitive": "Yes",
+  "later_version": "Not applicable",
+  "dist_type": "categorical",
+  "restricted": true,
+  "security_message": "Only available via special request. Contact Dr. Gaby Captur, gabriella.captur@ucl.ac.uk, for access to these data. ",
+  "mean": null,
+  "sd": null,
+  "series_size": 490.0,
+  "minimum": null,
+  "maximum": null,
+  "truly_longitudinal_field_id": "",
+  "truly_longitudinal_varnames": [],
+  "truly_longitudinal_years": [],
+  "linked_varnames": [],
+  "linked_years": [],
+  "categories": [
+    "Medical history [810]"
+  ],
+  "value_labels": [
+    {
+      "value": "-7.0",
+      "label": "Not part of MyoFit46"
+    },
+    {
+      "value": "-8.0",
+      "label": "Not applicable"
+    },
+    {
+      "value": "-9.0",
+      "label": "Unknown"
+    },
+    {
+      "value": "0.0",
+      "label": "Zero"
+    },
+    {
+      "value": "1.0",
+      "label": "One"
+    },
+    {
+      "value": "2.0",
+      "label": "Two"
+    }
+  ],
+  "category_counts": [
+    {
+      "label": "Zero",
+      "count": 198,
+      "pct": 40.4
+    },
+    {
+      "label": "One",
+      "count": 247,
+      "pct": 50.4
+    },
+    {
+      "label": "Two",
+      "count": 45,
+      "pct": 9.2
+    }
+  ],
+  "pdf": {
+    "varname": "nyha_class_myft",
+    "label": "New York Heart Association Functional Class at Enrolment  - Myofit sub-study",
+    "meta_rows": [
+      [
+        "Variable",
+        "nyha_class_myft"
+      ],
+      [
+        "Field ID",
+        "70907"
+      ],
+      [
+        "Label",
+        "New York Heart Association Functional Class at Enrolment  - Myofit sub-study"
+      ],
+      [
+        "Card Number",
+        "myft_med_hist"
+      ],
+      [
+        "Form",
+        "Myofit sub-study"
+      ],
+      [
+        "Question",
+        "Not applicable"
+      ],
+      [
+        "Year",
+        "2020-2024"
+      ],
+      [
+        "Derived Status",
+        "Yes"
+      ],
+      [
+        "Later Version",
+        "Not applicable"
+      ],
+      [
+        "Units",
+        "Not applicable"
+      ],
+      [
+        "Sensitive",
+        "Yes"
+      ],
+      [
+        "Reason Public",
+        "Not applicable"
+      ],
+      [
+        "Reason Sensitive",
+        "Low cell counts"
+      ],
+      [
+        "Notes",
+        "Divides participants into classes depending on if have cardiac disease and if so, how much their symptoms limit their life. None=no cardiac disease at baseline CMR; Class I= no limitations ; Class II=  slight limitation; Class III= marked limitation ; Class IV= severe limitation ; Not known."
+      ]
+    ],
+    "truly_longitudinal": null,
+    "linked_rows": [],
+    "doc_rows": [
+      [
+        "Questionnaires",
+        "https://skylark.ucl.ac.uk/NSHD/exploring/nshd-questionnaires/",
+        "View"
+      ]
+    ],
+    "cat_rows": [
+      [
+        "Medical history [810]",
+        "This category contains information on the past medical history including medication for the participants that took part in the Myofit (2020-2024) study."
+      ]
+    ],
+    "val_rows": [
+      [
+        "-7.0",
+        "Not part of MyoFit46",
+        true
+      ],
+      [
+        "-8.0",
+        "Not applicable",
+        true
+      ],
+      [
+        "-9.0",
+        "Unknown",
+        true
+      ],
+      [
+        "0.0",
+        "Zero",
+        false
+      ],
+      [
+        "1.0",
+        "One",
+        false
+      ],
+      [
+        "2.0",
+        "Two",
+        false
+      ]
+    ],
+    "dist_type": "categorical",
+    "freq_rows": [
+      [
+        "0",
+        "198",
+        "40%"
+      ],
+      [
+        "1",
+        "247",
+        "50%"
+      ],
+      [
+        "2",
+        "45",
+        "9%"
+      ],
+      [
+        "Displayed N",
+        "490",
+        "100%"
+      ]
+    ],
+    "freq_note": "Missing values have been excluded, and categories with low cell counts have been suppressed, from both the plot and the counts above."
+  },
+  "page": {
+    "varname": "nyha_class_myft",
+    "label": "New York Heart Association Functional Class at Enrolment  - Myofit sub-study",
+    "field_id_url": "https://datashare.ndph.ox.ac.uk/nshd46/field.cgi?id=70907",
+    "is_restricted": true,
+    "security_message": "Only available via special request. Contact Dr. Gaby Captur, gabriella.captur@ucl.ac.uk, for access to these data. ",
+    "meta_rows": [
+      {
+        "field": "Variable",
+        "value": "nyha_class_myft",
+        "is_field_id": false
+      },
+      {
+        "field": "Field ID",
+        "value": "70907",
+        "is_field_id": true
+      },
+      {
+        "field": "Label",
+        "value": "New York Heart Association Functional Class at Enrolment  - Myofit sub-study",
+        "is_field_id": false
+      },
+      {
+        "field": "Card Number",
+        "value": "myft_med_hist",
+        "is_field_id": false
+      },
+      {
+        "field": "Form",
+        "value": "Myofit sub-study",
+        "is_field_id": false
+      },
+      {
+        "field": "Question",
+        "value": "Not applicable",
+        "is_field_id": false
+      },
+      {
+        "field": "Year",
+        "value": "2020-2024",
+        "is_field_id": false
+      },
+      {
+        "field": "Derived Status",
+        "value": "Yes",
+        "is_field_id": false
+      },
+      {
+        "field": "Later Version",
+        "value": "Not applicable",
+        "is_field_id": false
+      },
+      {
+        "field": "Units",
+        "value": "Not applicable",
+        "is_field_id": false
+      },
+      {
+        "field": "Sensitive",
+        "value": "Yes",
+        "is_field_id": false
+      },
+      {
+        "field": "Reason Public",
+        "value": "Not applicable",
+        "is_field_id": false
+      },
+      {
+        "field": "Reason Sensitive",
+        "value": "Low cell counts",
+        "is_field_id": false
+      },
+      {
+        "field": "Notes",
+        "value": "Divides participants into classes depending on if have cardiac disease and if so, how much their symptoms limit their life. None=no cardiac disease at baseline CMR; Class I= no limitations ; Class II=  slight limitation; Class III= marked limitation ; Class IV= severe limitation ; Not known.",
+        "is_field_id": false
+      }
+    ],
+    "truly_longitudinal": null,
+    "linked_rows": [],
+    "doc_rows": [
+      {
+        "type": "Questionnaires",
+        "url": "https://skylark.ucl.ac.uk/NSHD/exploring/nshd-questionnaires/",
+        "text": "View"
+      }
+    ],
+    "cat_rows": [
+      {
+        "category": "Medical history [810]",
+        "description": "This category contains information on the past medical history including medication for the participants that took part in the Myofit (2020-2024) study.",
+        "url": "/OWL/docs/search_methods/browse_by_category/cat_pages/Medical_history_810.html",
+        "is_legacy": false
+      }
+    ],
+    "val_rows": [
+      {
+        "value": "-7.0",
+        "label": "Not part of MyoFit46",
+        "is_missing": true
+      },
+      {
+        "value": "-8.0",
+        "label": "Not applicable",
+        "is_missing": true
+      },
+      {
+        "value": "-9.0",
+        "label": "Unknown",
+        "is_missing": true
+      },
+      {
+        "value": "0.0",
+        "label": "Zero",
+        "is_missing": false
+      },
+      {
+        "value": "1.0",
+        "label": "One",
+        "is_missing": false
+      },
+      {
+        "value": "2.0",
+        "label": "Two",
+        "is_missing": false
+      }
+    ],
+    "counts": {
+      "linked": 0,
+      "docs": 1,
+      "cats": 1,
+      "vals": 6
+    },
+    "is_genomic": false,
+    "is_plot_excluded": false,
+    "dist_type": "categorical",
+    "dist_units": "Not applicable",
+    "chart": {
+      "type": "categorical",
+      "bars": [
+        {
+          "value": "0",
+          "label": "Zero",
+          "count": 198,
+          "pct": 40
+        },
+        {
+          "value": "1",
+          "label": "One",
+          "count": 247,
+          "pct": 50
+        },
+        {
+          "value": "2",
+          "label": "Two",
+          "count": 45,
+          "pct": 9
+        }
+      ]
+    },
+    "freq_rows": [
+      [
+        "0",
+        "198",
+        "40%"
+      ],
+      [
+        "1",
+        "247",
+        "50%"
+      ],
+      [
+        "2",
+        "45",
+        "9%"
+      ],
+      [
+        "Displayed N",
+        "490",
+        "100%"
+      ]
+    ],
+    "freq_note": "Missing values have been excluded, and categories with low cell counts have been suppressed, from both the plot and the counts above.",
+    "site_baseurl": "/OWL",
+    "browse_cat_url": "/OWL/docs/search_methods/browse_by_category/Browse_by_Category.html"
+  }
+}
